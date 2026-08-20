@@ -1,0 +1,72 @@
+.sf-ui-demo {
+  padding: 32px 24px;
+  border: 1px dashed #d62311;
+  background: #fff;
+}
+
+.sf-ui-demo-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.sf-ui-demo-kicker {
+  margin: 0 0 4px;
+  color: #d62311;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.sf-ui-demo h2 {
+  margin-top: 0;
+}
+
+.sf-ui-demo-widgets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0 24px;
+}
+
+.sf-ui-demo-grid {
+  margin: 0 0 24px;
+}
+
+.sf-ui-demo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.sf-ui-demo-table th,
+.sf-ui-demo-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid #e6e6e6;
+  vertical-align: top;
+}
+
+.sf-ui-demo-status {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sf-ui-demo-status-defined {
+  color: #1b7f3a;
+}
+
+.sf-ui-demo-status-failed {
+  color: #d62311;
+}
+
+.sf-ui-demo-status-css,
+.sf-ui-demo-status-loaded {
+  color: #0056b3;
+}
+
+eds-dsd-demo {
+  display: block;
+  margin: 0 0 24px;
+}
