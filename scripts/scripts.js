@@ -74,11 +74,25 @@ function buildWidgetAutoBlocks(main) {
 }
 
 /**
+ * Opt-in sf-ui proof on any page via ?proof=web-components
+ * so the insurance hub stays visually comparable until we want the demo.
+ */
+function buildSfUiProofAutoBlock(main) {
+  const proof = new URLSearchParams(window.location.search).get('proof');
+  if (proof !== 'web-components') return;
+  if (main.querySelector('.sf-ui-demo')) return;
+  const section = document.createElement('div');
+  section.append(buildBlock('sf-ui-demo', [['State Farm web components proof']]));
+  main.prepend(section);
+}
+
+/**
  * Builds all synthetic blocks in a container element.
  * @param {Element} main The container element
  */
 function buildAutoBlocks(main) {
   try {
+    buildSfUiProofAutoBlock(main);
     // auto load `*/fragments/*` references
     const fragments = [...main.querySelectorAll('a[href*="/fragments/"]')].filter((f) => !f.closest('.fragment'));
     if (fragments.length > 0) {
